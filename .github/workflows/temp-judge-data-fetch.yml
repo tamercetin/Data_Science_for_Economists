@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 env:
-  EXPECTED_SHA256: 4e868460ed6965a1ff099e49a359143aa8799e37aa4cb6260b6636bc657f4584
+  EXPECTED_SHA256: df2d3e8e3add438f770d42534a43642fcf48dc7bf3eab8e7f88ffcea995af2bf
 
 jobs:
   fetch:
