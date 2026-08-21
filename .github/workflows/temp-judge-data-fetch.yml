@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - '.github/workflows/temp-judge-data-fetch.yml'
+  pull_request:
+    paths:
+      - '.github/temp-judge-fetch-trigger.txt'
 
 permissions:
   contents: read
